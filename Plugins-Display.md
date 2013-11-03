@@ -1,9 +1,7 @@
 This page is for the badly named LCD Display plugin.
 
-It uses a standard HDD44780 compliant display
+It uses a standard HDD44780 compliant display.
 
-In my case I used a OLED from Maplin http://www.maplin.co.uk/alphanumeric-oled-character-displays-787316
-
+In my case I used a OLED from Maplin [OLED 20x2](http://www.maplin.co.uk/alphanumeric-oled-character-displays-787316)
 
 ![](http://i.imgur.com/DPVST6T.jpg)
-
