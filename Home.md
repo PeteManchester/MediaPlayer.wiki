@@ -10,9 +10,3 @@ Welcome to the MediaPlayer wiki!
 
 
 
-
-***
-
-Test Image 
-
-![Test screenshot](http://i.imgur.com/QBOxH00.png)
