@@ -1,5 +1,6 @@
+The configuration options can be edited in the file:
 
-Test Table
+`app.properties`
 
 Option | Description | Default Value
 --- | --- | ---
