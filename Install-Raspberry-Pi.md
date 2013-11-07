@@ -30,3 +30,40 @@ To test run the mediaplayer
 
 `sudo /home/pi/mediaplayer/run.sh`
 
+Some people have experienced issue with ^M characters being present in the run.sh after copying on the raspi (seems to be when copying from a Mac). You can check by using vi (sorry!!), if they are present you need to edit them out.
+
+Or you can create your own run.sh by using nano, enter the text:
+
+```
+#!/bin/sh
+
+DIRNAME="$( dirname "" )"
+cd "${DIRNAME}"
+java -jar /home/pi/mediaplayer/mediaplayer.jar &
+_wlanexist=$(ifconfig | grep wlan) || true
+if [ "$_wlanexist" ]; then
+	iwconfig wlan0 power off
+fi
+exit 0
+```
+
+To make the MediaPlayer start when the raspi starts make the following change:
+
+`sudo nano /etc/rc.local`
+
+And add the line:
+
+`/home/pi/mediaplayer/run.sh`
+
+For example:
+
+```
+# Print the IP address
+_IP=$(hostname -I) || true
+if [ "$_IP" ]; then
+  printf "My IP address is %s\n" "$_IP"
+fi
+iwconfig wlan0 power off
+/home/pi/mediaplayer/run.sh
+exit 0
+```
