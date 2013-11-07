@@ -16,6 +16,8 @@ Install MPlayer
 
 `sudo apt-get install mplayer`
 
+Or if you already know if you are going to use you don't need to install both, just the one you want to use. 
+
 Copy the Release/mediaplayer folder to the /home/pi/ directory (this should include the mediaplayer_lib directory)
 
 Change directory to /home/pi/mediaplayer
