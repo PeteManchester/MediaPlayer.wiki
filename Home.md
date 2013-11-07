@@ -8,5 +8,8 @@ Welcome to the MediaPlayer wiki!
 
 [Radio Stations](https://github.com/PeteManchester/MediaPlayer/wiki/Radio-Provider)
 
+[Plugins LCD Display](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-Display)
+
+
 
 
