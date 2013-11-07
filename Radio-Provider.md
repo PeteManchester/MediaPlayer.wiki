@@ -14,9 +14,13 @@ The format of the xml file is:
 
 Where:
 
-NAME      is the name displayed in the Control Point.
-URL       is the url of the radio feed.
-IMAGE URL is optional and is the url to an image file.
+ NAME      is the name displayed in the Control Point. 
+
+ URL       is the url of the radio feed. 
+
+ IMAGE URL is optional and is the url to an image file. 
+
+
 
 For Example:
 
@@ -27,4 +31,6 @@ For Example:
 		<image>http://onegoldensquare.com/images/uploads/2010/10/Absolute-radio-logo3.jpg</image>
 	</Channel>
 ```
+
+You can delete Channels or add your own Channels.
 
