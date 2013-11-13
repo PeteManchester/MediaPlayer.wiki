@@ -49,13 +49,58 @@ fi
 exit 0
 ```
 
-To make the MediaPlayer start when the raspi starts make the following change:
+Ian has supplied some scripts that configure mediaplayer as a service:
+
+Edit the scripts in the mediaplayer/scripts folder and then run the following commands:
+
+```
+sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
+sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
+sudo insserv mediaplayer
+```
+
+Once the service is installed mediplayer will be started when the raspberry pi boots up you can also 
+
+run the following commands
+
+`sudo service mediaplayer status/start/stop/restart`
+
+For those who are using only a Wifi connection you might need to disable the Power Management of your Wifi Adapter.
+If you run iwconfig
+
+`iwconfig'
+
+You can see if Power Management is enabled:
+
+```
+pi@rpistudy ~ $ iwconfig
+wlan0     IEEE 802.11bgn  ESSID:"OurHouse"
+          Mode:Managed  Frequency:2.437 GHz  Access Point: 60:A4:4C:D2:00:C8
+          Bit Rate=65 Mb/s   Tx-Power=20 dBm
+          Retry  long limit:7   RTS thr:off   Fragment thr:off
+          Power Management:on
+          Link Quality=41/70  Signal level=-69 dBm
+          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
+          Tx excessive retries:101  Invalid misc:965   Missed beacon:0
+
+lo        no wireless extensions.
+
+eth0      no wireless extensions.
+```
+
+If it is enabled you might need to disable it by editing the rc.local file:
 
 `sudo nano /etc/rc.local`
 
-And add the line:
+And add the lines:
 
-`/home/pi/mediaplayer/run.sh`
+```
+_wlanexist=$(ifconfig | grep wlan) || true
+if [ "$_wlanexist" ]; then
+	iwconfig wlan0 power off
+fi
+
+```
 
 For example:
 
@@ -65,7 +110,10 @@ _IP=$(hostname -I) || true
 if [ "$_IP" ]; then
   printf "My IP address is %s\n" "$_IP"
 fi
-iwconfig wlan0 power off
-/home/pi/mediaplayer/run.sh
+_wlanexist=$(ifconfig | grep wlan) || true
+if [ "$_wlanexist" ]; then
+	iwconfig wlan0 power off
+fi
+
 exit 0
 ```
