@@ -14,10 +14,7 @@ Welcome to the MediaPlayer wiki!
 
 Contributers
 
---- | --- 
-
-Pete Hoyle | Original Source code
-
-Ian Grant | Service Scripts
-
--- | --
+| Name        | Contribution           |
+| ------------- |:-------------:| 
+| Pete Hoyle      | Original Source Code | 
+| Ian Grant      | Service Scripts      |   
