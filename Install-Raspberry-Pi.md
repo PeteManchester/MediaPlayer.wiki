@@ -65,9 +65,8 @@ sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
 sudo insserv mediaplayer
 ```
 
-Once the service is installed mediplayer will be started when the raspberry pi boots up you can also 
-
-run the following commands
+Once the service is installed mediplayer will be started when the raspberry pi boots up.
+You can also run the following commands
 
 `sudo service mediaplayer status/start/stop/restart`
 
