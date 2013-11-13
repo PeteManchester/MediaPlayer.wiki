@@ -12,4 +12,12 @@ Welcome to the MediaPlayer wiki!
 
 
 
+Contributers
 
+--- | --- 
+
+Pete Hoyle | Original Source code
+
+Ian Grant | Service Scripts
+
+-- | --
