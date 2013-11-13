@@ -51,7 +51,13 @@ exit 0
 
 Ian has supplied some scripts that configure mediaplayer as a service:
 
-Edit the scripts in the mediaplayer/scripts folder and then run the following commands:
+Edit the scripts in the mediaplayer/scripts folder.
+
+In the mediaplayer.sh script put the correct path to your mediaplayer directory.
+
+In the mediaplayer.init script edit the USER and GROUP
+
+ and then run the following commands:
 
 ```
 sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
