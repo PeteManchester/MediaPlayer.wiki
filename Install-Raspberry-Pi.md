@@ -79,7 +79,7 @@ You can see if Power Management is enabled:
 
 ```
 pi@rpistudy ~ $ iwconfig
-wlan0     IEEE 802.11bgn  ESSID:"OurHouse"
+wlan0     IEEE 802.11bgn  ESSID:"*******"
           Mode:Managed  Frequency:2.437 GHz  Access Point: 60:A4:4C:D2:00:C8
           Bit Rate=65 Mb/s   Tx-Power=20 dBm
           Retry  long limit:7   RTS thr:off   Fragment thr:off
