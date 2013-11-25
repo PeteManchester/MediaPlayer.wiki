@@ -24,3 +24,16 @@ sudo update-alternatives --install "/usr/bin/java" "java" "/opt/java/jdk1.7.0_45
 
 sudo update-alternatives --set java /opt/java/jdk1.7.0_45/bin/java
 ```
+
+The third option is to install OpenJDK, it is very simple to install but some people think that it's performance is not as quick as Oracle JDK.
+
+`sudo apt-get install openjdk-7-jdk`
+
+If space on the SD card is a concern and you are not going to compile any Java on the Raspberry Pi then you could consider installing the JRE instead of JDK.
+For example:  
+ 
+`sudo apt-get install oracle-java7-jre`  
+
+Or 
+
+`sudo apt-get install openjdk-7-jre`
