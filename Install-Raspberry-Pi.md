@@ -6,6 +6,8 @@ To check if you have Java installed enter
 
 `java -version`
 
+If you don't already have Java installed you will need to install Java.
+
 Once you have Java installed you can start the installation.
 
 Install MPD
