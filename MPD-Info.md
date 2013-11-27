@@ -1,5 +1,4 @@
 
-
 How to compile and install the latest version:  
 
 Install MPD and MPC (Client)  
