@@ -24,12 +24,14 @@ audio_output {
 }
 ```
  
+If you are using a USB DAC that does not support hardware volume control you can try enabling software volume control
 
+`mixer_type			"software"`
  
   
   
   
-If you are feeling adventurous you can try compiling the latest vesrsion of mpd:  
+If you are feeling adventurous you can try compiling the latest version of mpd:  
 
 Install MPD and MPC (Client)  
 `sudo apt-get install mpd mpc`
@@ -65,3 +67,4 @@ sudo su
 echo DAEMON=/usr/local/bin/mpd >>/etc/default/mpd
 /etc/init.d/mpd start
 ```  
+
