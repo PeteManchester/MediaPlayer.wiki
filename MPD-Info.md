@@ -1,10 +1,40 @@
+How to install MPD
 
-How to compile and install the latest version:  
+`sudo apt-get install mpd`
+
+Recommended changes to the mpd.conf file in /etc directory
+
+Comment out the state_file to disable the resuming of last state when mpd starts up  
+`#state_file			"/var/lib/mpd/state"`
+
+Set the bind_to_address to be any, to enable you to connect external mpd clients
+
+`bind_to_address		"any"`
+
+Set the Audio Output
+```
+audio_output {  
+	type		"alsa"  
+	name		"My ALSA Device"  
+	device		"hw:0,0"	# optional  
+	format		"44100:16:2"	# optional  
+	#mixer_device	"default"	# optional  
+	#mixer_control	"PCM"		# optional  
+	#mixer_index	"0"		# optional  
+}
+```
+ 
+
+ 
+  
+  
+  
+If you are feeling adventurous you can try compiling the latest vesrsion of mpd:  
 
 Install MPD and MPC (Client)  
 `sudo apt-get install mpd mpc`
 
-Install the pre requirements
+Install the pre-requirements
 
 ```
 sudo apt-get install aptitude wget binutils gcc make subversion autoconf automake autotools-dev libtool pkg-config build-essential libncurses5-dev libncursesw5-dev gcc libglib2.0-dev
