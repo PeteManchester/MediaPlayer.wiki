@@ -47,8 +47,21 @@ sudo apt-get install libfaad2 libfaad-dev libflac8 libflac-dev libogg0 libogg-de
 ```  
 sudo su
 cd /home/pi
-git clone git://git.musicpd.org/master/mpd.git
+```  
 
+You can either clone the mpd source from the git repository
+
+`git clone git://git.musicpd.org/master/mpd.git`  
+
+Or you can download an earlier version from http://www.musicpd.org/download/mpd/
+
+And then extract the files
+
+`tar -zxvf <name>.tar.qz`  
+ 
+
+Then  
+```  
 cd ./mpd
 
 ./autogen.sh
