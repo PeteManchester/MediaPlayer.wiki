@@ -9,7 +9,7 @@ Welcome to the MediaPlayer wiki!
 [Radio Stations](https://github.com/PeteManchester/MediaPlayer/wiki/Radio-Provider)
 
 [Plugins LCD Display](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-Display)  
-[Plugins AlarmClock] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)
+[Plugins AlarmClock] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)  
 [Plugins Input Selector] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)
 
 
