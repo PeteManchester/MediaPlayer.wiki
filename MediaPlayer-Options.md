@@ -17,7 +17,8 @@ mplayer.path | The path to your mplayer app |
 mplayer.cache | The size of the cache mplayer will try to maintain | 
 mplayer.cache_min | The minimum size in percent of cache that mplayer will fill before playing the stream | 
 mpd.host | The Hostname of the mpd player | localhost
-mpd.port | the Port number of the mpd player | 6600
+mpd.port | the Port number of the mpd player | 6600  
+mpd.preload.timer | The time remaining on the current track when we add the next track to the MPD playlist |   
 log.file | The path the log file | 
 log.file.level | The log level, can be off,debug,info,warn,error,fatal | info 
 log.console.level | Used for debugging only, same options as above | off
