@@ -14,5 +14,8 @@ Because I used an OLED display I don't need any connections for the display cont
 
 ![](http://i.imgur.com/UC6WD4S.png)  
 
-[Midas OLED DataSheet](http://www.farnell.com/datasheets/1485419.pdf)
+[Midas OLED DataSheet](http://www.farnell.com/datasheets/1485419.pdf)  
+
+[Midas OLED DataSheets](http://www.midasdisplays.com/products/character-17.page)
+
 
