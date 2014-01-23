@@ -53,11 +53,17 @@ You can either clone the mpd source from the git repository
 
 `git clone git://git.musicpd.org/master/mpd.git`  
 
-Or you can download an earlier version from http://www.musicpd.org/download/mpd/
+Or you can download an earlier version from http://www.musicpd.org/download/mpd/  
+
+Or you can get the latest version from http://www.musicpd.org/download/mpd/stable/  
+
+Like this  
+
+`wget http://www.musicpd.org/download/mpd/stable/mpd-0.18.7.tar.xz`  
 
 And then extract the files
 
-`tar -zxvf <name>.tar.qz`  
+`tar -zxvf <name>.tar.xz`  
  
 
 Then  
