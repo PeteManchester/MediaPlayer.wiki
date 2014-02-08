@@ -222,6 +222,12 @@ My LIRCConfig.xml looks like this:
 </Mappings>
 ```
 
+The LIRCIntegration plugin will receive the event from MediaPlayer, it will then check the mapping and create the LIRC command, it will then put this command in a queue run in a separate thread to be processed.
+
+At the moment the plugin just handles ether VolumeInc and VolumeDec requests from the control points such as Kinsky, some control points such as BubbleDS send a SetVolume(xxx) request which at the moment is not handled. 
+
+LIRC seems to take a lot of CPU to execute a command and this can interfere with the audio playback.
+
 
 
 
