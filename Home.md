@@ -12,8 +12,8 @@ Welcome to the MediaPlayer wiki!
 
 [Plugins LCD Display](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-Display)  
 [Plugins AlarmClock] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-AlarmClock)  
-[Plugins Input Selector] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)
-[Plugins LIRCIntegration] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-LIRCIntegration)
+[Plugins Input Selector] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)  
+[Plugins LIRCIntegration] (https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-LIRCIntegration)  
 
 
 
