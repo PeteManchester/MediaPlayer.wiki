@@ -134,6 +134,7 @@ begin remote
 
       begin codes
           KEY_POWER                0xE916
+          KEY_POWER2               0xA156C936
           KEY_VOLUMEDOWN           0x7986
           KEY_VOLUMEUP             0xF906
           KEY_KP1                  0xA956
@@ -192,13 +193,13 @@ My LIRCConfig.xml looks like this:
 	<Mapping>
 		<Event>SourceChanged</Event>
 		<Name>Home PC</Name>
-		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP2</Command>
+		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP1</Command>
 	</Mapping>
 
 	<Mapping>
 		<Event>SourceChanged</Event>
 		<Name>iPod</Name>
-		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP5</Command>
+		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP3</Command>
 	</Mapping>
 
 	<Mapping>
@@ -213,10 +214,22 @@ My LIRCConfig.xml looks like this:
 		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP3</Command>
 	</Mapping>
 	
-		<Mapping>
+	<Mapping>
 		<Event>SourceChanged</Event>
 		<Name>Radio</Name>
 		<Command>irsend SEND_ONCE TEAC_H300 KEY_KP3</Command>
+	</Mapping>
+	
+	<Mapping>
+		<Event>StandbyChanged</Event>
+		<Name>true</Name>
+		<Command>irsend SEND_ONCE TEAC_H300 KEY_POWER2</Command>
+	</Mapping>
+	
+	<Mapping>
+		<Event>StandbyChanged</Event>
+		<Name>false</Name>
+		<Command>irsend SEND_ONCE TEAC_H300 KEY_POWER</Command>
 	</Mapping>
 
 </Mappings>
