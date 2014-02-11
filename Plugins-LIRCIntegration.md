@@ -164,7 +164,8 @@ At the moment there are two types of events:
 
 ```
 Volume (Up/Down)
-SourceChanged (Name of Source as configured in the InputSources.xml file)
+SourceChanged (Name of Source as configured in the InputSources.xml file)  
+StandbyChanged (true (in Standby) or false(not in Standby))  
 ```
 
 My LIRCConfig.xml looks like this:
