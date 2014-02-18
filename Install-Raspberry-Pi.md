@@ -132,3 +132,8 @@ ln -s mediaplayer_lib/ohNet/linux/armv6hf/ mediaplayer_lib/ohNet/default
 ```
 
 Currently we do provide the ohNet Libs for Win x86, Win x64, Linux i386, Linux x64, Linux Arm v5sf, Linux Arm v6sf, Linux Arm v6hf and Linux Arm v7.
+
+
+Some of the scripts now seem to have got ^M characters in them, to clean a file of ^M characters use the following command:
+
+`sed -i 's/\r$//g' <filename>`
