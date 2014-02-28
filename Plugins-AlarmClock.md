@@ -10,6 +10,7 @@ In the same directory as the AlarmClock.jar you should add an AlarmClock.xml, th
 <Alarms>
 	<Alarm>
 		<name>Absolute</name>
+        <status>On</status>
 		<time>00 30 07 ? * 2-6</time>
 		<volume>80</volume>
 		<shuffle>false</shuffle>
@@ -19,6 +20,7 @@ In the same directory as the AlarmClock.jar you should add an AlarmClock.xml, th
 
 	<Alarm>
 		<name>News Beat</name>
+        <status>Off</status>
 		<time>00 45 12 ? * 2-6</time>
 		<volume>100</volume>
 		<shuffle>false</shuffle>
@@ -44,7 +46,8 @@ In the same directory as the AlarmClock.jar you should add an AlarmClock.xml, th
 
 Where:
 
-'name' is a unique name for the alarm.  
+'name' is a unique name for the alarm.   
+'status' Can be either On or Off, determines if the alarm is enabled or disabled. Default value is On.   
 'time' is the time the action will occur, in the quartz cron format (http://www.cronmaker.com).  
 'volume' sets the volume of the MediaPlayer.  
 'type' can be either Radio, PlayList or Off.  
