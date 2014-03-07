@@ -72,6 +72,10 @@ You can also run the following commands
 
 `sudo service mediaplayer status/start/stop/restart`
 
+If for any reason you need to remove the mediaplayer service, use the following command
+
+`insserv -r mediaplayer`
+
 For those who are using only a Wifi connection you might need to disable the Power Management of your Wifi Adapter.
 If you run iwconfig
 
