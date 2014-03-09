@@ -27,5 +27,5 @@ The option `songcast.latency.enabled` is used to set the playback mode, if laten
 
 The Songcast Sender can be set to use either Multicast or Unicast, MediaPlayer can work with either protocol. In testing I found that when using Multicast my Wifi network traffic would be swamped, virtually disabling my Wifi.
 
-With Unicast there is an extra protocol involved where the Sender will send the audio to one Receiver, if another Receiver then registers with the Sender, the sender will nominate one Receiver as a peer and the others a slaves, the peer will forward the audio onto the slaves. There is some slight delay whilst the peer and slaves are nominated and also if a peer leaves another slave is then promoted to a peer, which interrupts play back for a few seconds.
+With Unicast there is an extra protocol involved where the Sender will send the audio to one Receiver, if another Receiver then registers with the Sender, the sender will nominate one Receiver as a peer and the others as slaves, the peer will forward the audio onto the slaves. There is some slight delay whilst the peer and slaves are nominated and also if a peer leaves another slave is then promoted to a peer, which interrupts play back for a few seconds.
 
