@@ -15,6 +15,5 @@ Welcome to the MediaPlayer wiki!
 [Plugins Input Selector](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins---Input-Selector)  
 [Plugins LIRCIntegration](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-LIRCIntegration)  
 [Plugins Fullscreen](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-Fullscreen)
-
-
+[Plugins LastFM](https://github.com/PeteManchester/MediaPlayer/wiki/Plugins-LastFM)
   
