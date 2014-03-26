@@ -24,6 +24,8 @@ log.file.level | The log level, can be off,debug,info,warn,error,fatal | info
 log.console.level | Used for debugging only, same options as above | off
 openhome.debug.level | Set the log level of the OpenHome libraries, values can be None, Trace, Thread, Network, Timer, SsdpMulticast, SsdpUnicast, Http, Device, XmlFetch, Service, Event, Topology, DvInvocation, DvEvent, DvWebSocket, Bonjour, DvDevice, Error, All, Verbose | Error
 openhome.port | The port used by the MediaPlayer, if left blank a random port will be used | 
+web.http.port | The port used by the MediaPlayer WebServer | 8088
+start.http.daemon | Should the MediaPlayer WebServer be started | true
 
 If you are using mpd to playback the tracks you don't need to worry about setting the mplayer options, and if you are using mplayer you don't need to worry about the mpd files.
 
