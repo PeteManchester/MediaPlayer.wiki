@@ -12,6 +12,7 @@ playlist.max | The maximum number of tracks in the playlist (maximum is 1000) | 
 save.local.playlist | Is the playlist saved locally | true
 enableAVTransport | If you are using only Kinsky as your Control Point you dont need the AVTransport, if you are using other CPs such as Asset Control you will need to enable this option (values are 'true' or 'false') | 
 enableReceiver | Determines if the SongCast Receiver Source is displayed in the Control Point. It looks good but at the moment it doesn't do anything !! | 
+startup_volume  | Sets the volume at the startup of MediaPlayer, if set to -1 this option is ignored  
 mplayer.playlist | The type of streams supported by mplayer | 
 mplayer.path | The path to your mplayer app | 
 mplayer.cache | The size of the cache mplayer will try to maintain | 
