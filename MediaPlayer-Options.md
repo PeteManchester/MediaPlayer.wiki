@@ -6,27 +6,29 @@ Below is a list of options:
 
 Option | Description | Default Value
 --- | --- | ---
-friendly.name | The name of the MediaPlayer as shown in the Control Point | 
-player | Which application should be used to play the files, can be either mpd or mplayer | 
-playlist.max | The maximum number of tracks in the playlist (maximum is 1000) | 1000
-save.local.playlist | Is the playlist saved locally | true
-enableAVTransport | If you are using only Kinsky as your Control Point you dont need the AVTransport, if you are using other CPs such as Asset Control you will need to enable this option (values are 'true' or 'false') | 
-enableReceiver | Determines if the SongCast Receiver Source is displayed in the Control Point. It looks good but at the moment it doesn't do anything !! | 
-startup_volume  | Sets the volume at the startup of MediaPlayer, if set to -1 this option is ignored  
-mplayer.playlist | The type of streams supported by mplayer | 
-mplayer.path | The path to your mplayer app | 
-mplayer.cache | The size of the cache mplayer will try to maintain | 
-mplayer.cache_min | The minimum size in percent of cache that mplayer will fill before playing the stream | 
-mpd.host | The Hostname of the mpd player | localhost
-mpd.port | the Port number of the mpd player | 6600  
+mediaplayer_friendly_name | The name of the MediaPlayer as shown in the Control Point | 
+mediaplayer_player | Which application should be used to play the files, can be either mpd or mplayer | 
+mediaplayer_playlist_max | The maximum number of tracks in the playlist (maximum is 1000) | 1000
+mediaplayer_save_local_playlist | Is the playlist saved locally | true
+mediaplayer_enable_avTransport| If you are using only Kinsky as your Control Point you dont need the AVTransport, if you are using other CPs such as Asset Control you will need to enable this option (values are 'true' or 'false') | 
+mediaplayer_enable_receiver  | Determines if the SongCast Receiver Source is displayed in the Control Point. It looks good but at the moment it doesn't do anything !! | 
+mediapalyer_startup_volume  | Sets the volume at the startup of MediaPlayer, if set to -1 this option is ignored  
+mplayer_playlist  | The type of streams supported by mplayer | 
+mplayer_path | The path to your mplayer app | 
+mplayer_cache_size | The size of the cache mplayer will try to maintain | 
+mplayer_cache_min | The minimum size in percent of cache that mplayer will fill before playing the stream | 
+mpd_host | The Hostname of the mpd player | localhost
+mpd_port | the Port number of the mpd player | 6600  
 mpd.preload.timer | The time remaining on the current track when we add the next track to the MPD playlist |   
-log.file | The path the log file | 
-log.file.level | The log level, can be off,debug,info,warn,error,fatal | info 
-log.console.level | Used for debugging only, same options as above | off
-openhome.debug.level | Set the log level of the OpenHome libraries, values can be None, Trace, Thread, Network, Timer, SsdpMulticast, SsdpUnicast, Http, Device, XmlFetch, Service, Event, Topology, DvInvocation, DvEvent, DvWebSocket, Bonjour, DvDevice, Error, All, Verbose | Error
-openhome.port | The port used by the MediaPlayer, if left blank a random port will be used | 
-web.http.port | The port used by the MediaPlayer WebServer | 8088
-start.http.daemon | Should the MediaPlayer WebServer be started | true
+log_file_name | The path the log file | 
+log_file_level | The log level, can be off,debug,info,warn,error,fatal | info 
+log_console_level | Used for debugging only, same options as above | off
+openhome_log_level | Set the log level of the OpenHome libraries, values can be None, Trace, Thread, Network, Timer, SsdpMulticast, SsdpUnicast, Http, Device, XmlFetch, Service, Event, Topology, DvInvocation, DvEvent, DvWebSocket, Bonjour, DvDevice, Error, All, Verbose | Error
+openhome_port | The port used by the MediaPlayer, if left blank a random port will be used | 
+web_server_port | The port used by the MediaPlayer WebServer | 8088
+web_server_enabled | Should the MediaPlayer WebServer be started | true  
+songcast_soundcard_name  |The Soundcard that is used to play the Songcast Stream, if left empty the Audio Jack of the Raspi will be used |  
+songcast_latency_enabled  | Determines whether the Songcast playback will be delayed for the duration specified by the Songcast Sender |  
 
 If you are using mpd to playback the tracks you don't need to worry about setting the mplayer options, and if you are using mplayer you don't need to worry about the mpd files.
 
