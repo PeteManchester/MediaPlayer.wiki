@@ -11,7 +11,7 @@ mediaplayer_player | Which application should be used to play the files, can be 
 mediaplayer_playlist_max | The maximum number of tracks in the playlist (maximum is 1000) | 1000
 mediaplayer_save_local_playlist | Is the playlist saved locally | true
 mediaplayer_enable_avTransport| If you are using only Kinsky as your Control Point you dont need the AVTransport, if you are using other CPs such as Asset Control you will need to enable this option (values are 'true' or 'false') | 
-mediaplayer_enable_receiver  | Determines if the SongCast Receiver Source is displayed in the Control Point. It looks good but at the moment it doesn't do anything !! | 
+mediaplayer_enable_receiver  | Determines if the SongCast Receiver Source is displayed in the Control Point.  | 
 mediapalyer_startup_volume  | Sets the volume at the startup of MediaPlayer, if set to -1 this option is ignored  
 mplayer_playlist  | The type of streams supported by mplayer | 
 mplayer_path | The path to your mplayer app | 
