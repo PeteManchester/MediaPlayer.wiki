@@ -1,36 +1,117 @@
 The MediaPlayer provides a list of Radio Stations, these Stations can be configured by editing the 
 
-`RadioList.xml`
+`RadioList.json`
 
-The format of the xml file is:
+The format of the file is:
 
-```
-	<Channel>
-		<id>NAME</id>
-		<url>URL</url>
-		<image>IMAGE URL</image>
-	</Channel>
-```
+{
+    "head": {
+        "title": "Favorites",
+        "status": "200"
+    },
+    "body": [
+        {
+            "element": "outline",
+            "text": "Shows (2)",
+            "key": "shows",
+            "children": [
+
+            ]
+        },
+        {
+            "element": "outline",
+            "text": "Stations (33)",
+            "key": "stations",
+            "children": [
+                {
+                    "element": "outline",
+                    "type": "audio",
+                    "text": "96.2 | The Revolution (Rock)",
+                    "URL": "http://opml.radiotime.com/Tune.ashx?id=s45508&partnerId=yvcOjvJP&username=petehoyle",                   
+                    "image": "http://d1i6vahw24eb07.cloudfront.net/s45508q.png",
+                    "item": "station",
+                    "preset_id": "s45508",
+                    "icy_reverse": true
+                },
+                {
+                    "element": "outline",
+                    "type": "audio",
+                    "text": "1197 | Absolute Radio (Adult Contemporary)",
+                    "URL": "http://opml.radiotime.com/Tune.ashx?id=s46593&partnerId=yvcOjvJP&username=petehoyle",                  
+                    "image": "http://d1i6vahw24eb07.cloudfront.net/s16679q.png",
+                    "item": "station",
+                    "preset_id": "s46593"
+                },
+                {
+                    "element": "outline",
+                    "type": "audio",
+                    "text": "102.0 | Capital Manchester (Top 40/Pop)",
+                    "URL": "http://opml.radiotime.com/Tune.ashx?id=s18587&partnerId=yvcOjvJP&username=petehoyle",                    
+                    "image": "http://d1i6vahw24eb07.cloudfront.net/s18587q.png",
+                    "item": "station",
+                    "preset_id": "s18587"
+                }
+            ]
+        }
+    ]
+}
 
 Where:
 
- NAME      is the name displayed in the Control Point. 
+ element     should always be 'audio'
+ 
+ type        Is normally 'audio'
 
- URL       is the url of the radio feed. 
+ text        is the name displayed in the Control Point. 
 
- IMAGE URL is optional and is the url to an image file. 
+ URL         is the url of the radio feed. 
 
+ image       is optional and is the url to an image file. 
 
+ item        is normally 'station'
 
-For Example:
+ preset_id   the letters are stripped and then this should be unique numeric id of the station,
 
-```
-	<Channel>
-		<id>Absolute DAB</id>
-		<url>http://mp3-ar-128.timlradio.co.uk</url>
-		<image>http://onegoldensquare.com/images/uploads/2010/10/Absolute-radio-logo3.jpg</image>
-	</Channel>
-```
+ icy_reverse is optional and allows you to reverse the title and artist information provided by ICY      
 
 You can delete Channels or add your own Channels.
+
+The format is very similar to the format used by TuneIn.com.
+
+To find stations to add you can use the url 
+
+http://opml.radiotime.com/Browse.ashx?render=json
+
+for example to start looking for Local stations you can use
+
+http://opml.radiotime.com/Browse.ashx?c=local&render=json
+
+Which will give you a list of local stations
+
+For Manchester you would then get the url
+
+http://opml.radiotime.com/Browse.ashx?id=r100781&render=json
+
+And then you get as list of stations, you can then get the parts you need and add them to your RadioList.xml
+There are more attributes than are needed but MediaPlayer will ignore those.
+
+{ "element" : "outline", 
+"type" : "audio", 
+"text" : "2BR 99.8 (Top 40/Pop)", 
+"URL" : "http://opml.radiotime.com/Tune.ashx?id=s45533", 
+"bitrate" : "64", 
+"reliability" : "98", 
+"guide_id" : "s45533", 
+"subtext" : "Music Fun Life", 
+"genre_id" : "g61", 
+"formats" : "wma,mp3", 
+"item" : "station", 
+"image" : "http://d1i6vahw24eb07.cloudfront.net/s45533q.png", 
+"now_playing_id" : "s45533", 
+"preset_id" : "s45533" }
+
+It would be much easier to just be able to read your favourites you have configured at TuneIn.com and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
+
+You can validate your RadioList.json at http://jsonlint.com/
+
 
