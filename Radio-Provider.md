@@ -3,7 +3,7 @@ The MediaPlayer provides a list of Radio Stations, these Stations can be configu
 `RadioList.json`
 
 The format of the file is:
-
+```
 {
     "head": {
         "title": "Favorites",
@@ -55,6 +55,7 @@ The format of the file is:
         }
     ]
 }
+```  
 
 Where:
 
@@ -94,7 +95,7 @@ http://opml.radiotime.com/Browse.ashx?id=r100781&render=json
 
 And then you get as list of stations, you can then get the parts you need and add them to your RadioList.xml
 There are more attributes than are needed but MediaPlayer will ignore those.
-
+```
 { "element" : "outline", 
 "type" : "audio", 
 "text" : "2BR 99.8 (Top 40/Pop)", 
@@ -109,7 +110,7 @@ There are more attributes than are needed but MediaPlayer will ignore those.
 "image" : "http://d1i6vahw24eb07.cloudfront.net/s45533q.png", 
 "now_playing_id" : "s45533", 
 "preset_id" : "s45533" }
-
+```  
 It would be much easier to just be able to read your favourites you have configured at TuneIn.com and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
 
 You can validate your RadioList.json at http://jsonlint.com/
