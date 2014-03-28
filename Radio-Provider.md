@@ -59,21 +59,23 @@ The format of the file is:
 
 Where:
 
- element     should always be 'audio'
+|--- | --- |   
+
+| element | Should always be 'audio' |
  
- type        Is normally 'audio'
+| type | Is normally 'audio' |
 
- text        is the name displayed in the Control Point. 
+| text | Is the name displayed in the Control Point. |
 
- URL         is the url of the radio feed. 
+ URL | Is the url of the radio feed. 
 
- image       is optional and is the url to an image file. 
+ image  | is optional and is the url to an image file. 
 
- item        is normally 'station'
+ item  | is normally 'station'
 
- preset_id   the letters are stripped and then this should be unique numeric id of the station,
+ preset_id  |   the letters are stripped and then this should be unique numeric id of the station,
 
- icy_reverse is optional and allows you to reverse the title and artist information provided by ICY      
+ icy_reverse  | is optional and allows you to reverse the title and artist information provided by ICY      
 
 You can delete Channels or add your own Channels.
 
