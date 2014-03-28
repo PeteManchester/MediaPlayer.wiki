@@ -2,6 +2,7 @@ The MediaPlayer provides a list of Radio Stations, these Stations can be configu
 
 `RadioList.json`
 
+
 The format of the file is:
 ```
 {
@@ -59,23 +60,16 @@ The format of the file is:
 
 Where:
 
-|--- | --- |   
-
-| element | Should always be 'audio' |
- 
-| type | Is normally 'audio' |
-
-| text | Is the name displayed in the Control Point. |
-
- URL | Is the url of the radio feed. 
-
- image  | is optional and is the url to an image file. 
-
- item  | is normally 'station'
-
- preset_id  |   the letters are stripped and then this should be unique numeric id of the station,
-
- icy_reverse  | is optional and allows you to reverse the title and artist information provided by ICY      
+Option | Description 
+--- | --- 
+element | Should always be 'audio'
+ type | Is normally 'audio' 
+text | Is the name displayed in the Control Point. 
+URL | Is the url of the radio feed. 
+image  | Is optional and is the url to an image file. 
+item  | Is normally 'station'
+preset_id  |   The letters are stripped and then this should be unique numeric id of the station,
+icy_reverse  | Is optional and allows you to reverse the title and artist information provided by ICY      
 
 You can delete Channels or add your own Channels.
 
