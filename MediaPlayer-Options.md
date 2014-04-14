@@ -29,6 +29,8 @@ web_server_port | The port used by the MediaPlayer WebServer | 8088
 web_server_enabled | Should the MediaPlayer WebServer be started | true  
 songcast_soundcard_name  |The Soundcard that is used to play the Songcast Stream, if left empty the Audio Jack of the Raspi will be used |  
 songcast_latency_enabled  | Determines whether the Songcast playback will be delayed for the duration specified by the Songcast Sender |  
+airplay_enabled  | Determines whether the AirPlay receiver is enabled  |  true  
+airplay_port  |  UDP Port used by AirPlay |  5000 
 
 If you are using mpd to playback the tracks you don't need to worry about setting the mplayer options, and if you are using mplayer you don't need to worry about the mpd files.
 
