@@ -27,7 +27,7 @@ openhome_log_level | Set the log level of the OpenHome libraries, values can be 
 openhome_port | The port used by the MediaPlayer, if left blank a random port will be used | 
 web_server_port | The port used by the MediaPlayer WebServer | 8088
 web_server_enabled | Should the MediaPlayer WebServer be started | true  
-songcast_soundcard_name  |The Soundcard that is used to play the Songcast Stream, if left empty the Audio Jack of the Raspi will be used |  
+java_soundcard_name  |The Soundcard that is used to play the Songcast and Airplay Stream, if left empty the Audio Jack of the Raspi will be used |  
 songcast_latency_enabled  | Determines whether the Songcast playback will be delayed for the duration specified by the Songcast Sender |  
 airplay_enabled  | Determines whether the AirPlay receiver is enabled  |  true  
 airplay_port  |  UDP Port used by AirPlay |  5000 
