@@ -1,4 +1,4 @@
-The MediaPlayer provides a list of Radio Stations, these Stations can be configured by editing the 
+The MediaPlayer provides a templace of Radio Stations, these Stations can be configured by editing the 
 
 `RadioList.json`
 
@@ -107,6 +107,10 @@ There are more attributes than are needed but MediaPlayer will ignore those.
 "now_playing_id" : "s45533", 
 "preset_id" : "s45533" }
 ```  
+
+A sample RadioList is also provided in RadioList.json.sample, this has examples of a custom TuneIn station, some 'Shows' and a lot of local Manchester stations.
+
+
 It would be much easier to just be able to read your favourites you have configured at TuneIn.com and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
 
 You can validate your RadioList.json at http://jsonlint.com/
