@@ -9,7 +9,7 @@ airplay_enabled=true
 airplay_port=5002
 ```
 
-The AirPlay Receiver uses a  Java Sound Player, which is used just for the Songcast and Airplay receivers, all other channels still use either MPD or mplayer. By default the AirPlayReceiver will output the sound to the Headphone socket and so this option can be used to direct the audio output to a DAC, this has only been tested with USB DACs but should also work with I2C DACs.
+The AirPlay Receiver uses a  Java Sound Player, which is used just for the Songcast and Airplay receivers, all other channels still use either MPD or mplayer. By default the AirPlay Receiver will output the sound to the Headphone socket and so this option can be used to direct the audio output to a DAC, this has only been tested with USB DACs but should also work with I2C DACs.
 
 At startup MediaPlayer will write the name of the available Audio Devices to the log file, for example:
 
