@@ -5,13 +5,13 @@ airplay_latency_enabled
 java_soundcard_suffix
 mediaplayer_max_volume
 
-Changes have been made to:
-Songcast: Now uses the Netty API, simplifying the source code and also providing improved performance
-Grizzly http libs have been upgraded to v2.13.12
-Added longpolling support to the http server, used at the moment for the lyric page
-Fixed StatusPage.html, now the log textarea auto resizes
-MainPage.html fixed some config issues
-Added Comet.html as a poc for lyric lookup
+Changes have been made to:  
+Songcast: Now uses the Netty API, simplifying the source code and also providing improved performance  
+Grizzly http libs have been upgraded to v2.13.12  
+Added longpolling support to the http server, used at the moment for the lyric page  
+Fixed StatusPage.html, now the log textarea auto resizes  
+MainPage.html fixed some config issues  
+Added Comet.html as a poc for lyric lookup  
 
 
 
