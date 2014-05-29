@@ -1,5 +1,20 @@
 This page contains details about the current beta version of MediaPlayer
 
+New config options in this release are:
+airplay_latency_enabled
+java_soundcard_suffix
+mediaplayer_max_volume
+
+Changes have been made to:
+Songcast: Now uses the Netty API, simplifying the source code and also providing improved performance
+Grizzly http libs have been upgraded to v2.13.12
+Added longpolling support to the http server, used at the moment for the lyric page
+Fixed StatusPage.html, now the log textarea auto resizes
+MainPage.html fixed some config issues
+Added Comet.html as a poc for lyric lookup
+
+
+
 The configuration options can be edited in the file:
 
 `app.properties`
@@ -37,4 +52,3 @@ airplay_latency_enabled  | Adds two seoonds latency to the audio  |  false
 airplay_port  |  UDP Port used by AirPlay |  5000   
 
 If you are using mpd to playback the tracks you don't need to worry about setting the mplayer options, and if you are using mplayer you don't need to worry about the mpd files.
-
