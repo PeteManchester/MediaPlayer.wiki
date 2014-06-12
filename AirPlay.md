@@ -4,7 +4,7 @@ MediaPlayer supports the Apple AirPlay stream.
 The additional config options for the AirPlay in the app.properties file are:
 
 ```
-java.soundcard.name=Audio [plughw:0,0]
+java_soundcard_suffix=[PLUGHW:0,0]--PRIMARY SOUND DRIVER  
 airplay_enabled=true
 airplay_port=5002
 ```
