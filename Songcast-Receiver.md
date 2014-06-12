@@ -3,7 +3,7 @@ There is a test version of MediaPlayer that implements a Songcast Receiver.
 The additional config options for the Songcast Receiver in the app.properties file are:
 
 ```
-java.soundcard.name=Audio [plughw:0,0]
+java_soundcard_suffix=[PLUGHW:0,0]--PRIMARY SOUND DRIVER  
 songcast.latency.enabled=true;
 mediaplayer_enable_receiver=true  
 
@@ -23,7 +23,7 @@ At startup MediaPlayer will write the name of the available Audio Devices to the
 2014-03-07 16:46:40,434 [main] INFO  [org.rpi.main.StartMe] End Of Audio Devices
 ```
 
-Then choose the Audio device you want the Songcast/AirPlay Receiver to use.
+The active device on linux is usually the one that ends with [plughw:0,0] as configured in the option 'java_soundcard_suffix'  
 
 The option `songcast.latency.enabled` is used to set the playback mode, if latency is enabled then the Songcast Receiver will try to implement the latency value sent by the Songcast Sender. If latency is disabled then the Songcast Receiver will just play the audio as soon as it arrives from the Sender.
 
