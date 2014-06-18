@@ -31,7 +31,7 @@ The format of the file is:
                     "URL": "http://opml.radiotime.com/Tune.ashx?id=s45508&partnerId=yvcOjvJP&username=petehoyle",                   
                     "image": "http://d1i6vahw24eb07.cloudfront.net/s45508q.png",
                     "item": "station",
-                    "preset_id": "s45508",
+                    "guide_id": "s45508",
                     "icy_reverse": true
                 },
                 {
@@ -41,7 +41,7 @@ The format of the file is:
                     "URL": "http://opml.radiotime.com/Tune.ashx?id=s46593&partnerId=yvcOjvJP&username=petehoyle",                  
                     "image": "http://d1i6vahw24eb07.cloudfront.net/s16679q.png",
                     "item": "station",
-                    "preset_id": "s46593"
+                    "guide_id": "s46593"
                 },
                 {
                     "element": "outline",
@@ -50,7 +50,7 @@ The format of the file is:
                     "URL": "http://opml.radiotime.com/Tune.ashx?id=s18587&partnerId=yvcOjvJP&username=petehoyle",                    
                     "image": "http://d1i6vahw24eb07.cloudfront.net/s18587q.png",
                     "item": "station",
-                    "preset_id": "s18587"
+                    "guide_id": "s18587"
                 }
             ]
         }
@@ -68,7 +68,7 @@ text | Is the name displayed in the Control Point.
 URL | Is the url of the radio feed. 
 image  | Is optional and is the url to an image file. 
 item  | Is normally 'station'
-preset_id  |   The letters are stripped and then this should be unique numeric id of the station,
+guide_id  |   The letters are stripped and then this should be unique numeric id of the station,
 icy_reverse  | Is optional and allows you to reverse the title and artist information provided by ICY      
 
 You can delete Channels or add your own Channels.
