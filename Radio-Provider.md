@@ -111,7 +111,7 @@ There are more attributes than are needed but MediaPlayer will ignore those.
 A sample RadioList is also provided in RadioList.json.sample, this has examples of a custom TuneIn station, some 'Shows' and a lot of local Manchester stations.
 
 
-It would be much easier to just be able to read your favourites you have configured at TuneIn.com and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
+It would be much easier for MediaPlayer to just be able to read your favourites you have configured at TuneIn.com automatically and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
 
 You can validate your RadioList.json at http://jsonlint.com/
 
