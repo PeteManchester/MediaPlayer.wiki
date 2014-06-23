@@ -139,7 +139,7 @@ And comment out the line
 
 so it will be 
 
-'#options snd-usb-audio index=-2' 
+`#options snd-usb-audio index=-2`
 
 If you are using an ArchLinux Raspi, please note, that you need to have the package binutils (we need the binary readelf) installed, to automatically detect the ABI (HardFloat or SoftFloat). Furthermore (on all platforms) you can link the corresponding lib directory to the default directory, e.g.
 
