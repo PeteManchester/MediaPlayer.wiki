@@ -131,11 +131,11 @@ exit 0
 
 If you are using a USB DAC you may need to edit the /etc/modprobe.d/alsa-base.conf to enable the USB DAC.
 
-`nano /etc/modprobe.d/alsa-base.conf'
+`nano /etc/modprobe.d/alsa-base.conf`  
 
 And comment out the line  
 
-`options snd-usb-audio index=-2` 
+`options snd-usb-audio index=-2`  
 
 so it will be 
 
