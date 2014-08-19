@@ -115,7 +115,7 @@ It would be much easier for MediaPlayer to just be able to read your favourites 
 
 If you can find a partner id you could use the following URL to get the list of your favorite stations.
 
-http://opml.radiotime.com/Browse.ashx?c=presets&partnerid=<ID>&username=<USERNAME>
+http://opml.radiotime.com/Browse.ashx?c=presets&partnerid=[ID]&username=[USERNAME]
 
 You can validate your RadioList.json at http://jsonlint.com/
 
