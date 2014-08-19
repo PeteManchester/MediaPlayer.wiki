@@ -113,6 +113,10 @@ A sample RadioList is also provided in RadioList.json.sample, this has examples 
 
 It would be much easier for MediaPlayer to just be able to read your favourites you have configured at TuneIn.com automatically and indeed the MediaPlayer could do this, but unfortunately I am not able to obtain a PartnerId from TuneIn.com. 
 
+If you can find a partner id you could use the following URL to get the list of your favorite stations.
+
+http://opml.radiotime.com/Browse.ashx?c=presets&partnerid=<ID>&username=<USERNAME>
+
 You can validate your RadioList.json at http://jsonlint.com/
 
 
