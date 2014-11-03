@@ -59,16 +59,16 @@ Or you can get the latest version from http://www.musicpd.org/download/mpd/stabl
 
 Like this  
 
-`wget http://www.musicpd.org/download/mpd/stable/mpd-0.18.7.tar.xz`  
+`wget http://www.musicpd.org/download/mpd/stable/mpd-0.19.1.tar.gz`  
 
 And then extract the files
 
-`tar -zxvf <name>.tar.xz`  
+`tar -zxvf <name>.tar.gz`  
  
 
 Then  
 ```  
-cd ./mpd
+cd cd mpd_0.19.1
 
 ./autogen.sh
 ```  
