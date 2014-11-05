@@ -68,7 +68,7 @@ And then extract the files
 
 Then  
 ```  
-cd cd mpd_0.19.1
+cd mpd-0.19.1
 
 ./autogen.sh
 ```  
