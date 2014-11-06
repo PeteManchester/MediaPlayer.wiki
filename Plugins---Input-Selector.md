@@ -9,7 +9,7 @@ The CustomInputSource.jar should be located in the mediaplayer/plugins directory
 The format of the xml is very easy:   
 'name' is the name you want displayed in the Control Point.  
 'type' can be either PlayList, Radio or Custom.  
-'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected.  
+'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected. The Pin Number refers to the WiringPi pin numbering scheme.     
 
 ```  
 <?xml version="1.0" encoding="UTF-8"?>
