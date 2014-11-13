@@ -13,7 +13,7 @@ The format of the xml is very easy:
 
 ```  
 <?xml version="1.0" encoding="UTF-8"?>
-<Sources>
+<Sources default_pin="7" standby_pin="16">
 	<Source>
 		<name>PlayList</name>
 		<type>Playlist</type>
