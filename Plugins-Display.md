@@ -12,7 +12,7 @@ Here is the connection diagram for the LCD (I've just discovered [Fritzing](http
 
 Because I used an OLED display I don't need any connections for the display contrast or +V or Ov for the LED power  
 
-![](http://i.imgur.com/UC6WD4S.png)  
+![](http://i.imgur.com/00WkxRU.png)  
 
 [Midas OLED DataSheet](http://www.farnell.com/datasheets/1485419.pdf)  
 
