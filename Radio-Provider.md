@@ -69,7 +69,8 @@ URL | Is the url of the radio feed.
 image  | Is optional and is the url to an image file. 
 item  | Is normally 'station'
 guide_id  |   The letters are stripped and then this should be unique numeric id of the station,
-icy_reverse  | Is optional and allows you to reverse the title and artist information provided by ICY      
+icy_reverse  | Is optional and allows you to reverse the title and artist information provided by ICY  
+keep_url   |   Optional, keep the URL of the RadioList.json rather than the feed from TuneIn       
 
 You can delete Channels or add your own Channels.
 
