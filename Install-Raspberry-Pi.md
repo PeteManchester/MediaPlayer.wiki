@@ -62,8 +62,8 @@ In the mediaplayer.init script edit the USER and GROUP
 Some of the scripts now seem to have got ^M characters in them, to clean a file of ^M characters use the following commands:
 
 ```
-`sed -i 's/\r$//g' mediaplayer.init`
-`sed -i 's/\r$//g' mediaplayer.sh`
+sed -i 's/\r$//g' mediaplayer.init
+sed -i 's/\r$//g' mediaplayer.sh
 ```
 
  and then run the following commands:
