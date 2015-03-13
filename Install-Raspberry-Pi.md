@@ -59,6 +59,13 @@ In the mediaplayer.sh script put the correct path to your mediaplayer directory.
 
 In the mediaplayer.init script edit the USER and GROUP
 
+Some of the scripts now seem to have got ^M characters in them, to clean a file of ^M characters use the following commands:
+
+```
+`sed -i 's/\r$//g' mediaplayer.init`
+`sed -i 's/\r$//g' mediaplayer.sh`
+```
+
  and then run the following commands:
 
 ```
@@ -66,6 +73,8 @@ sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
 sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
 sudo insserv mediaplayer
 ```
+
+
 
 Once the service is installed mediplayer will be started when the raspberry pi boots up.
 You can also run the following commands
