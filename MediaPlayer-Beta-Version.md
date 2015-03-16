@@ -7,7 +7,7 @@ java_sound_software_mixer_enabled (true or false) If the soundcard does not supp
 
 Changes have been made to:  
 Airplay - Implemented MetaData
-Airplay - Made more stable
+Airplay - Made more stable   
 Airplay - Added delay to start of sound stream to stop harsh noise whilst Decryption libs are using all the CPU  
 Grizzly http libs have been upgraded to v2.3.14
 Netty Libs have been updated to v4.0.25  
