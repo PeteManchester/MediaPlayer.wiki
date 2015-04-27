@@ -20,3 +20,15 @@ Set the JAVA_HOME
 `make ohNetJavaAll`
 
 Go and have a cup of tea....
+
+Now Openhome seem to have split the required classes between two different libraries, ohnet and ohnet-genertated
+
+http://forums.openhome.org/showthread.php?tid=1373&pid=2749
+http://forums.openhome.org/showthread.php?tid=1339
+
+The libraries can be downloaded from here:
+
+http://www.openhome.org/releases/artifacts/ohNet/
+
+http://www.openhome.org/releases/artifacts/ohNetGenerated/
+
