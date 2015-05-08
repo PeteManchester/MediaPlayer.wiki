@@ -9,7 +9,7 @@ mediaplayer/
 'stopTrack' - Stop the Current Track   
 'incVolume' - Increase the Volume   
 'decVolume' - Decrease the Volume   
-'muteVolume?value=<true or false>' - Mute the Volume   
+'muteVolume?value=(true or false)' - Mute the Volume   
 
 For example
 
