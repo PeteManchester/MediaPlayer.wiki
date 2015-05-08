@@ -2,7 +2,7 @@ The following commands have been added as a RESTful interface:
 
 mediaplayer/
 
-'setStandbyMode?value=<true or false>' - Set the StandyMode   
+'setStandbyMode?value=(true or false)' - Set the StandyMode   
 'getStandbyMode' - Get the Current StandbyMode   
 'nextTrack' - Play the Next Track in Playlist   
 'previousTrack' - Play the Previous Track, if track has played for more than 5 secs current track is started again   
