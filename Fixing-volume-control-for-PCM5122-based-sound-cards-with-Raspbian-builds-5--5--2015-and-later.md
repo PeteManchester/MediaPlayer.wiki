@@ -16,7 +16,7 @@ For MPD, find where the example ALSA device is configured as follows:
         mixer_index     "0"             # optional
     }
 
-Change `"PCM"` to `"Digital`" and restart mpd (using 'sudo service mpd restart'). Check the end of the mpd log file (/var/log/mpd/mpd.log). If you have a single line like:
+Change `"PCM"` to `"Digital"` and restart mpd (using 'sudo service mpd restart'). Check the end of the mpd log file (/var/log/mpd/mpd.log). If you have a single line like:
 
 `Jun 06 22:00 : avahi: Service 'Music Player' successfully established.`
 
