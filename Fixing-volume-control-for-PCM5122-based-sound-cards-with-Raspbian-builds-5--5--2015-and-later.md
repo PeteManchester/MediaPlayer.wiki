@@ -12,7 +12,7 @@ For MPD, find where the example ALSA device is configured as follows:
         device          "hw:0,0"        # optional
         format          "44100:16:2"    # optional
         mixer_device    "default"       # optional
-        mixer_control   "PCM"       # optional
+        mixer_control   "PCM"           # optional
         mixer_index     "0"             # optional
     }
 
