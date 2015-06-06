@@ -6,7 +6,7 @@ The new version of Raspbian (5/5/2015) includes changes to the driver for TI PCM
 
 For MPD, find where the example ALSA device is configured as follows:
 
-`audio_output {
+    audio_output {
         type            "alsa"
         name            "My ALSA Device"
         device          "hw:0,0"        # optional
@@ -14,7 +14,7 @@ For MPD, find where the example ALSA device is configured as follows:
         mixer_device    "default"       # optional
         mixer_control   "PCM"       # optional
         mixer_index     "0"             # optional
-}`
+    }
 
 Change "PCM" to "Digital" and restart mpd (using 'sudo service mpd restart'). Check the end of the mpd log file (/var/log/mpd/mpd.log). If you have a single line like "Jun 06 22:00 : avahi: Service 'Music Player' successfully established." then mpd has succeeded in finding the volume control. If you also have a line like "Jun 06 21:55 : mixer: Failed to read mixer for 'My ALSA Device': no such mixer control: ..." then it has not succeeded. You may also want to comment out the "format" line to stop forcing the card to use the specified format.
 
