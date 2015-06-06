@@ -2,7 +2,7 @@ The new version of Raspbian (5/5/2015) includes changes to the driver for TI PCM
 
 **Note:** Other operating systems have incorporate these changes as well. A similar procedure will need to be performed on them in order to get the volume control working. If they use mpd then a similar procedure to that outlined below may be used.
 
-## MPD
+### MPD
 
 For MPD, find where the example ALSA device is configured as follows:
 
@@ -20,4 +20,4 @@ Change "PCM" to "Digital" and restart mpd (using 'sudo service mpd restart'). Ch
 
 The changes to the PCM5122 driver have also modified the range of the volume control. The card's master volume will be set to 80% at startup. Increasing the volume to higher levels now causes worse distortion that before the change. To prevent selecting volume levels where sound may be distorted, set both the startup volume and maximum volume in MediaPlayer to 80. The easiest way to do this is via the web UI at, for example, 192.168.1.1:8088
 
-### to do: mplayer
+#### to do: mplayer
