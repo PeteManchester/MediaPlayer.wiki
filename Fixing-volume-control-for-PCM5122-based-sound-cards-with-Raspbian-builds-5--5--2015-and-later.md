@@ -1,6 +1,6 @@
 The new version of Raspbian (5/5/2015) includes changes to the driver for TI PCM5122 based sound cards, including the IQaudIO-DAC+ and HifiBerry DAC+. The name of the master volume mixer control has been changed with the result that MediaPlayer is unable to control the volume on the sound card. The fix is to make a small change to the configuration of the software used to play the audio.
 
-**Note:** Other operating systems have incorporate these changes as well. A similar procedure will need to be performed on them in order to get the volume control working. If they use mpd then a similar procedure to that outlined below may be used.
+**Note:** Other operating systems have incorporate these changes as well.
 
 ### MPD
 
