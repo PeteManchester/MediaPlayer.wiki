@@ -13,10 +13,7 @@ Priority: optional
 Architecture: all
 Maintainer: Pete Hoyle 
 Description: Test Java MediaPlayer install 
- .
- And other description goes
- here too.
- .
+
 ```
 
 Create debian/DEBIAN/postinst file
