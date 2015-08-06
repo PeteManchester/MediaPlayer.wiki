@@ -1,9 +1,9 @@
-create folder /home/pi/mediaplayer_install
-create debian folder
-create home/pi/mediaplayer folder in debian folder
-copy mediaplayer files to debian/home/pi/mediaplayer folder
-create debian/DEBIAN
-Create debian/DEBIAN/control file
+create folder /home/pi/mediaplayer_install   
+create debian folder   
+create home/pi/mediaplayer folder in debian folder   
+copy mediaplayer files to debian/home/pi/mediaplayer folder   
+create debian/DEBIAN   
+Create debian/DEBIAN/control file   
 
 ```
 Package: mediaplayer
