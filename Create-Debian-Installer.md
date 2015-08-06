@@ -28,8 +28,8 @@ insserv mediaplayer
 exit 0
 
 
-dpkg --build debian
+`dpkg --build debian`
 
-dpkg -i debian.deb
+`dpkg -i debian.deb`
 
 
