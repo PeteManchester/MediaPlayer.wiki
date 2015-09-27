@@ -33,7 +33,7 @@ songcast_latency_enabled  | Determines whether the Songcast playback will be del
 airplay_enabled  | Determines whether the AirPlay receiver is enabled  |  true  
 airplay_latency_enabled  | Adds two seoonds latency to the audio  |  false
 airplay_port  |  UDP Port used by AirPlay |  5000  
-airplay_master_volume_enabled |If 'true' changing the AirPlay Volume will updatethe Master Volume, if 'false' changing the AirPlay volume will only change the Airplay volume and not updatethe Master Volume | true   
+airplay_master_volume_enabled |If 'true' changing the AirPlay Volume will update the Master Volume, if 'false' changing the AirPlay volume will only change the Airplay volume and not update the Master Volume | true   
   
 
 
