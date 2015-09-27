@@ -32,7 +32,9 @@ java_soundcard_suffix  |A 'double dash' separated list of the suffix that is use
 songcast_latency_enabled  | Determines whether the Songcast playback will be delayed for the duration specified by the Songcast Sender |  
 airplay_enabled  | Determines whether the AirPlay receiver is enabled  |  true  
 airplay_latency_enabled  | Adds two seoonds latency to the audio  |  false
-airplay_port  |  UDP Port used by AirPlay |  5000   
+airplay_port  |  UDP Port used by AirPlay |  5000  
+airplay_master_volume_enabled |If 'true'Changing the AirPlay Volume will change the Master Volume, if 'false' changing the AirPlay volume will only change the Airplay volume and not change the Master Volume | true   
+  
 
 
 If you are using mpd to playback the tracks you don't need to worry about setting the mplayer options, and if you are using mplayer you don't need to worry about the mpd files.
