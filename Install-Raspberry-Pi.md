@@ -1,8 +1,10 @@
-The MediaPlayer can be installed on either Raspian Wheezy HardFloat or Raspian Wheezy SoftFloat.
+To install MediaPlayer.
 
-If you are not sure which version to use, choose the HardFloat version, which from version 2013-09-25-wheezy-raspbian has Java pre installed.
+Download the latest MediaPlayer.zip from https://github.com/PeteManchester/MediaPlayer/releases
 
-To check if you have Java installed enter
+
+
+Check if you have Java installed enter
 
 `java -version`
 
@@ -14,13 +16,13 @@ Install MPD
 
 `sudo apt-get install mpd`
 
-Install MPlayer
+Or install MPlayer
 
 `sudo apt-get install mplayer`
 
 Or if you already know which player you are going to use you don't need to install both, just the one you want to use. 
 
-Copy the Release/mediaplayer folder to the /home/pi/ directory (this should include the mediaplayer_lib directory)
+Extract the MediaPlayer.zip to the /home/pi/ directory (this should include the mediaplayer_lib directory)
 
 Change directory to /home/pi/mediaplayer
 
