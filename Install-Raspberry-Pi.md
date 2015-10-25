@@ -12,6 +12,8 @@ If you don't already have Java installed you will need to [Install Java](https:/
 
 Once you have Java installed you can start the installation.
 
+Install either MPD or MPlayer, if you already know which player you are going to use you don't need to install both, just the one you want to use. 
+
 Install MPD
 
 `sudo apt-get install mpd`
@@ -19,8 +21,7 @@ Install MPD
 Or install MPlayer
 
 `sudo apt-get install mplayer`
-
-Or if you already know which player you are going to use you don't need to install both, just the one you want to use. 
+ 
 
 Extract the MediaPlayer.zip to the /home/pi/ directory (this should include the mediaplayer_lib directory)
 
@@ -36,7 +37,11 @@ To test run the mediaplayer
 
 `sudo /home/pi/mediaplayer/run.sh`
 
-Some people have experienced issue with ^M characters being present in the run.sh after copying on the raspi (seems to be when copying from a Mac). You can check by using vi (sorry!!), if they are present you need to edit them out.
+Some people have experienced issue with ^M characters being present in the run.sh after copying on the raspi (seems to be when copying from a Mac). You can check by using vi (sorry!!), if they are present you need to edit them out. (All scripts should not contain any ^M characters now)
+
+Or to clean a file of ^M characters use the following command:
+
+`sed -i 's/\r$//g' <filename>`
 
 Or you can create your own run.sh by using nano, enter the text:
 
@@ -159,8 +164,3 @@ ln -s mediaplayer_lib/ohNet/linux/armv6hf/ mediaplayer_lib/ohNet/default
 ```
 
 Currently we do provide the ohNet Libs for Win x86, Win x64, Linux i386, Linux x64, Linux Arm v5sf, Linux Arm v6sf, Linux Arm v6hf and Linux Arm v7.
-
-
-Some of the scripts now seem to have got ^M characters in them, to clean a file of ^M characters use the following command:
-
-`sed -i 's/\r$//g' <filename>`
