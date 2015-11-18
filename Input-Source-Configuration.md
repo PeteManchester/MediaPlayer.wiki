@@ -1,14 +1,15 @@
-This plugin if for the Raspi only, because it uses the GPIO.
 
-This plugin allow you to configure Input Sources for the MediaPlayer, these are displayed in a suitable Control Point such as Kinsky and when the input source is selected a configurable GPIO pin is taken high. This can be used to drive relays which allow the source to be connected to the Amplifier.
 
-The sources are configured in the InputSources.xml file which should be located in the mediaplayer directory.
+The InputSources.xml file allows you to configure Input Sources for the MediaPlayer, these are displayed in a suitable Control Point such as Kinsky and when the input source is selected a configurable GPIO pin is taken high. This can be used to drive relays which allow the source to be connected to the Amplifier.
 
-The CustomInputSource.jar should be located in the mediaplayer/plugins directory.
+The configuration of the GPIO Pins is only available for MediaPlayer on a Raspi.
+
+The InputSources.xml file which should be located in the mediaplayer directory.
+
 
 The format of the xml is very easy:   
 'name' is the name you want displayed in the Control Point.  
-'type' can be either PlayList, Radio or Custom.  
+'type' can be either PlayList, Radio, Receiver or Custom.  
 'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected. 
 
 There is also configuration for a standby_pin that will be high when not in standby and low when in standby, this could be used to switch on an off external equipment such as an amplifier.
