@@ -174,7 +174,7 @@ To reorder my cards, I first create a file named /etc/modprobe.d/alsa-base.conf.
 `options snd_usb_audio index=0`  
 `options snd_bcm2835 index=1`  
 
-`# Does the reordering.`
+`# Does the reordering.`  
 `options snd slots=snd_usb_audio,snd_bcm2835`  
 
 The comments should explain what each line does. Once you do that, it seems you have to reboot your machine for it to work.
