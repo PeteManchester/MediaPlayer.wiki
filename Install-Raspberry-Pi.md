@@ -163,19 +163,20 @@ http://raspberrypi.stackexchange.com/questions/40831/how-do-i-configure-my-sound
 
 First of all, check to see what order your cards have been loaded in:
 
-$ cat /proc/asound/modules
- 0 snd_bcm2835
- 1 snd_usb_audio
-Counting cards begins from 0 so the default bcm2835 is loaded first and my USB card which has my mic is loaded second.
+`$ cat /proc/asound/modules`
+ `0 snd_bcm2835`
+ `1 snd_usb_audio`
+`Counting cards begins from 0 so the default bcm2835 is loaded first and my USB card which has my mic is loaded second.`
 
 To reorder my cards, I first create a file named /etc/modprobe.d/alsa-base.conf. It can be named anything you want as long as it ends with .conf. I then added the following:
 
-# This sets the index value of the cards but doesn't reorder.
-options snd_usb_audio index=0
-options snd_bcm2835 index=1
+`# This sets the index value of the cards but doesn't reorder.`
+`options snd_usb_audio index=0`
+`options snd_bcm2835 index=1`
 
-# Does the reordering.
-options snd slots=snd_usb_audio,snd_bcm2835
+`# Does the reordering.`
+`options snd slots=snd_usb_audio,snd_bcm2835`
+
 The comments should explain what each line does. Once you do that, it seems you have to reboot your machine for it to work.
 
 
