@@ -145,7 +145,7 @@ fi
 exit 0
 ```
 
-If you are using a USB DAC you may need to edit the /etc/modprobe.d/alsa-base.conf to enable the USB DAC.
+If you are using a USB DAC on Wheezy or before you may need to edit the /etc/modprobe.d/alsa-base.conf to enable the USB DAC.
 
 `nano /etc/modprobe.d/alsa-base.conf`  
 
@@ -156,6 +156,28 @@ And comment out the line
 so it will be 
 
 `#options snd-usb-audio index=-2`
+
+If you are using Jessie then you need to follow these instructions to make your USB SoundCard the default sound card:
+
+http://raspberrypi.stackexchange.com/questions/40831/how-do-i-configure-my-sound-for-jasper-on-raspbian-jessie
+
+First of all, check to see what order your cards have been loaded in:
+
+$ cat /proc/asound/modules
+ 0 snd_bcm2835
+ 1 snd_usb_audio
+Counting cards begins from 0 so the default bcm2835 is loaded first and my USB card which has my mic is loaded second.
+
+To reorder my cards, I first create a file named /etc/modprobe.d/alsa-base.conf. It can be named anything you want as long as it ends with .conf. I then added the following:
+
+# This sets the index value of the cards but doesn't reorder.
+options snd_usb_audio index=0
+options snd_bcm2835 index=1
+
+# Does the reordering.
+options snd slots=snd_usb_audio,snd_bcm2835
+The comments should explain what each line does. Once you do that, it seems you have to reboot your machine for it to work.
+
 
 If you are using an ArchLinux Raspi, please note, that you need to have the package binutils (we need the binary readelf) installed, to automatically detect the ABI (HardFloat or SoftFloat). Furthermore (on all platforms) you can link the corresponding lib directory to the default directory, e.g.
 
