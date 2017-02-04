@@ -157,7 +157,7 @@ so it will be
 
 `#options snd-usb-audio index=-2`
 
-If you are using Jessie then you need to follow these instructions to make your USB SoundCard the default sound card:
+If you are using a DAC on Jessie then you need to follow these instructions to make your USB SoundCard the default sound card:
 
 http://raspberrypi.stackexchange.com/questions/40831/how-do-i-configure-my-sound-for-jasper-on-raspbian-jessie
 
@@ -170,12 +170,12 @@ First of all, check to see what order your cards have been loaded in:
 
 To reorder my cards, I first create a file named /etc/modprobe.d/alsa-base.conf. It can be named anything you want as long as it ends with .conf. I then added the following:
 
-`# This sets the index value of the cards but doesn't reorder.`
-`options snd_usb_audio index=0`
-`options snd_bcm2835 index=1`
+`# This sets the index value of the cards but doesn't reorder.`  
+`options snd_usb_audio index=0`  
+`options snd_bcm2835 index=1`  
 
 `# Does the reordering.`
-`options snd slots=snd_usb_audio,snd_bcm2835`
+`options snd slots=snd_usb_audio,snd_bcm2835`  
 
 The comments should explain what each line does. Once you do that, it seems you have to reboot your machine for it to work.
 
