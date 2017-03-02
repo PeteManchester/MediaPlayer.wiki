@@ -1,4 +1,4 @@
-This page is for the badly named LCD Display plugin.
+
 
 It is for the Rapsi only because it uses the GPIO.  
 
@@ -20,6 +20,21 @@ MediaPlayer should now detect the new plugin, this can be seen in the log file:
 [main] DEBUG [org.rpi.plugin.lcddisplay.LCDDisplayImpl] Find Class, ClassName: org.rpi.plugin.lcddisplay.LCDDisplayImpl
 
 
+Once the plugin is detected by mediaplayer you can then edit the LCD.xml file:  
+
+<LCD columns="20"> 
+    <lcdrow><text> Artist:[PERFORMER] Album:[ALBUM] Title:[TITLE] Composer:[COMPOSER] Conductor:[CONDUCTOR] Year:[DATE{yyyy}]</text></lcdrow>
+    <lcdrow><text>Vol:[VOLUME]  Time:[TIME]</text></lcdrow>
+    <lcdrow><text>Line 3</text></lcdrow>
+    <lcdrow><text>Line 1</text></lcdrow>
+    <lcdstandby><text>[SYS_DATE{yyyy.MM.dd  hh:mm:ss}]</text></lcdstandby>
+    <lcdstandby><text>[SYS_MEMORY_USED] [SYS_CPU_TEMP]C [SYS_BOARD_TYPE]</text></lcdstandby>
+</LCD>
+
+Where:
+
+'columns' is the number of columns supported by your LCD Display.  
+Each 'lcdrow' tag defines a row on your display.  
 
 Here is the connection diagram for the LCD (I've just discovered [Fritzing](http://fritzing.org/))
 
