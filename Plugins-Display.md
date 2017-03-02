@@ -8,12 +8,12 @@ In my case I used a OLED from Maplin [OLED 20x2](http://www.maplin.co.uk/alphanu
 
 ![](http://i.imgur.com/DPVST6T.jpg)  
 
-To install the plugin:
-Create directory called 'plugins' (if not already created) in the mediaplayer directory (/home/pi/mediaplayer).
-In the plugins directory create a folder called 'LCDDisplay' (can be any name you want).
-Copy the LCD.xml and LCDDisplay.jar file into the LCDDisplay folder.
-Restart mediaplayer.
-MediaPlayer should now detect the new plugin, this can be seen in the log file:
+To install the plugin:  
+Create directory called 'plugins' (if not already created) in the mediaplayer directory (/home/pi/mediaplayer).  
+In the plugins directory create a folder called 'LCDDisplay' (can be any name you want).  
+Copy the LCD.xml and LCDDisplay.jar file into the LCDDisplay folder.  
+Restart mediaplayer.  
+MediaPlayer should now detect the new plugin, this can be seen in the log file:  
 
 [main] DEBUG [org.rpi.os.OSManager] Attempt to Load Plugin: LCDDisplay.jar file:/home/pi/mediaplayer/plugins/LCDDisplay/LCDDisplay.jar
 [main] DEBUG [org.rpi.plugin.lcddisplay.LCDDisplayImpl] Init LCDDisplayImpl
