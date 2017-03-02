@@ -55,6 +55,8 @@ SYS_CPU_TEMP
 SYS_MEMORY_FREE  
 SYS_DATE  
 
+After making any changes to the LCD.xml always restart mediaplayer.  
+
 When in Standby the 'lcdstandby' tags will be displayed.  
 
 Here is the connection diagram for the LCD (I've just discovered [Fritzing](http://fritzing.org/))
@@ -65,13 +67,13 @@ The connections were taken from this exmample:
 https://github.com/Pi4J/pi4j/blob/master/pi4j-example/src/main/java/WiringPiLcdExample.java  
 http://pi4j.com/pins/model-b-rev2.html  
 
-4 bit Data using 
-GPIO 0
-GPIO 1
-GPIO 2
-GPIO 3
+4 bit Data using:
+LCD Data bit 1 = GPIO 0    
+LCD Data bit 2 = GPIO 1  
+LCD Data bit 3 = GPIO 2  
+LCD Data bit 4 = GPIO 3  
 
-LCD RS Pin = GPIO 11
+LCD RS Pin = GPIO 11  
 LCD Strobe Pin = GPIO 10
 
 ![](http://i.imgur.com/00WkxRU.png)  
