@@ -21,20 +21,40 @@ MediaPlayer should now detect the new plugin, this can be seen in the log file:
 
 
 Once the plugin is detected by mediaplayer you can then edit the LCD.xml file:  
-
+```xml
 <LCD columns="20"> 
-    <lcdrow><text> Artist:[PERFORMER] Album:[ALBUM] Title:[TITLE] Composer:[COMPOSER] Conductor:[CONDUCTOR] Year:[DATE{yyyy}]</text></lcdrow>
-    <lcdrow><text>Vol:[VOLUME]  Time:[TIME]</text></lcdrow>
-    <lcdrow><text>Line 3</text></lcdrow>
-    <lcdrow><text>Line 1</text></lcdrow>
-    <lcdstandby><text>[SYS_DATE{yyyy.MM.dd  hh:mm:ss}]</text></lcdstandby>
-    <lcdstandby><text>[SYS_MEMORY_USED] [SYS_CPU_TEMP]C [SYS_BOARD_TYPE]</text></lcdstandby>
-</LCD>
+    <lcdrow><text> Artist:[PERFORMER] Album:[ALBUM] Title:[TITLE] Composer:[COMPOSER] Conductor:[CONDUCTOR] Year:[DATE{yyyy}]</text></lcdrow>  
+    <lcdrow><text>Vol:[VOLUME]  Time:[TIME]</text></lcdrow>  
+    <lcdrow><text>Line 3</text></lcdrow>  
+    <lcdrow><text>Line 1</text></lcdrow>  
+    <lcdstandby><text>[SYS_DATE{yyyy.MM.dd  hh:mm:ss}]</text></lcdstandby>  
+    <lcdstandby><text>[SYS_MEMORY_USED] [SYS_CPU_TEMP]C [SYS_BOARD_TYPE]</text></lcdstandby>  
+</LCD>  
+```
 
 Where:
 
 'columns' is the number of columns supported by your LCD Display.  
-Each 'lcdrow' tag defines a row on your display.  
+Each 'lcdrow' tag defines a row on your display.
+
+Variables  for that can be used from the track metadata are:  
+FULL_DETAILS  
+ARTIST 
+TITLE  
+ALBUM 
+PERFORMER
+COMPOSER  
+CONDUCTOR  
+DATE  
+STANDBY
+
+System variables that can be displayed are:  
+SYS_MEMORY_USED  
+SYS_CPU_TEMP  
+SYS_MEMORY_FREE  
+SYS_DATE  
+
+When in Standby the 'lcdstandby' tags will be displayed.  
 
 Here is the connection diagram for the LCD (I've just discovered [Fritzing](http://fritzing.org/))
 
