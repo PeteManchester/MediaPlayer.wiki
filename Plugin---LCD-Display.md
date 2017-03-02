@@ -1,8 +1,9 @@
+This page details the installation and configuration of the LCD Display Plugin.
 
-
-It is for the Rapsi only because it uses the GPIO.  
-
+Some points to note:
+It is for the Rapsi only because it uses the GPIO.
 It uses a standard HDD44780 compliant display.
+It uses the Pi4J
 
 In my case I used a OLED from Maplin [OLED 20x2](http://www.maplin.co.uk/alphanumeric-oled-character-displays-787316)
 
@@ -59,6 +60,19 @@ When in Standby the 'lcdstandby' tags will be displayed.
 Here is the connection diagram for the LCD (I've just discovered [Fritzing](http://fritzing.org/))
 
 Because I used an OLED display I don't need any connections for the display contrast or +V or Ov for the LED power  
+
+The connections were taken from this exmample:
+https://github.com/Pi4J/pi4j/blob/master/pi4j-example/src/main/java/WiringPiLcdExample.java  
+http://pi4j.com/pins/model-b-rev2.html  
+
+4 bit Data using 
+GPIO 0
+GPIO 1
+GPIO 2
+GPIO 3
+
+LCD RS Pin = GPIO 11
+LCD Strobe Pin = GPIO 10
 
 ![](http://i.imgur.com/00WkxRU.png)  
 
