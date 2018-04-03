@@ -35,10 +35,10 @@ Once the plugin is detected by mediaplayer you can then edit the LCD.xml file:
 
 Where:
 
-'columns' is the number of columns supported by your LCD Display.  
-'pin_rs' is the GPIO Pin of the RS connection to the LCD Display. 
-'pin_strobe' is the GPIO Pin of the Strobe connection to the LCD Display. 
-'pin_data_x' is the GPIO Pin of the Data x connection to the LCD Display in the range 1 to 8. 
+'columns' is the number of columns supported by your LCD Display.   
+'pin_rs' is the GPIO Pin of the RS connection to the LCD Display.  
+'pin_strobe' is the GPIO Pin of the Strobe connection to the LCD Display.  
+'pin_data_x' is the GPIO Pin of the Data x connection to the LCD Display in the range 1 to 8.   
 Each 'lcdrow' tag defines a row on your display.
 
 Variables  for that can be used from the track metadata are:  
