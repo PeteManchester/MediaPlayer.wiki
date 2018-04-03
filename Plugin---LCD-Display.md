@@ -23,7 +23,7 @@ MediaPlayer should now detect the new plugin, this can be seen in the log file:
 
 Once the plugin is detected by mediaplayer you can then edit the LCD.xml file:  
 ```xml
-<LCD columns="20"> 
+<LCD columns="20" pin_rs="11" pin_strobe="10" pin_data_1="0" pin_data_2="1" pin_data_3="2" pin_data_4="3" pin_data_5="0" pin_data_6="0" pin_data_7="0" pin_data_8="0"> 
     <lcdrow><text> Artist:[PERFORMER] Album:[ALBUM] Title:[TITLE] Composer:[COMPOSER] Conductor:[CONDUCTOR] Year:[DATE{yyyy}]</text></lcdrow>  
     <lcdrow><text>Vol:[VOLUME]  Time:[TIME]</text></lcdrow>  
     <lcdrow><text>Line 3</text></lcdrow>  
@@ -36,6 +36,9 @@ Once the plugin is detected by mediaplayer you can then edit the LCD.xml file:
 Where:
 
 'columns' is the number of columns supported by your LCD Display.  
+'pin_rs' is the GPIO Pin of the RS connection to the LCD Display. 
+'pin_strobe' is the GPIO Pin of the Strobe connection to the LCD Display. 
+'pin_data_x' is the GPIO Pin of the Data x connection to the LCD Display in the range 1 to 8. 
 Each 'lcdrow' tag defines a row on your display.
 
 Variables  for that can be used from the track metadata are:  
@@ -67,7 +70,7 @@ The connections were taken from this exmample:
 https://github.com/Pi4J/pi4j/blob/master/pi4j-example/src/main/java/WiringPiLcdExample.java  
 http://pi4j.com/pins/model-b-rev2.html  
 
-4 bit Data using:
+4 bit Data using the default values: 
 LCD Data bit 1 = GPIO 0    
 LCD Data bit 2 = GPIO 1  
 LCD Data bit 3 = GPIO 2  
