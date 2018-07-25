@@ -1,12 +1,16 @@
+The newer version of Raspi already have Java installed and so the notes below are for reference only.
+
 There are many different ways to install Java.
 
 The easiest way is to use the command
 
-`sudo apt-get install oracle-java7-jdk`
+`sudo apt-get install oracle-java(x)-jdk`
+
+Where (x) is the version of Java.
 
 But older versions of Raspi might not support this.
 
-Below is another way to install Java if the above method doesn't work (the version numbers may change)
+Below is another way to install Java if the above method doesn't work (the version numbers may change, please check the version of Java required by MediaPlayer)
 
 
 ```Download from - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html  
