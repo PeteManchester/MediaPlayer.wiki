@@ -160,7 +160,7 @@ LIRCConfig.xml
 
 The LIRCConfig.xml maps the mediaplayer events to the lirc commands.
 
-At the moment there are two types of events:
+At the moment there are three types of events:
 
 ```
 Volume (Up/Down)
