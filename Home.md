@@ -10,9 +10,9 @@ Welcome to the MediaPlayer wiki!
 
 [Radio Stations](https://github.com/PeteManchester/MediaPlayer/wiki/Radio-Provider)
 
-[AirPlay] (https://github.com/PeteManchester/MediaPlayer/wiki/AirPlay)  
+[AirPlay](https://github.com/PeteManchester/MediaPlayer/wiki/AirPlay)  
 
-[Songcast] (https://github.com/PeteManchester/MediaPlayer/wiki/Songcast-Receiver)  
+[Songcast](https://github.com/PeteManchester/MediaPlayer/wiki/Songcast-Receiver)  
 
 ## Plugins
 
