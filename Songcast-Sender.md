@@ -13,6 +13,20 @@ audio_output {
 #	bitrate		"128"			# do not define if quality is defined
 	format		"44100:16:2"
 	always_on       "yes"			# prevent MPD from disconnecting all listeners when playback is stopped.
-#	tags            "yes"			# httpd supports sending tags to listening streams.
+	tags            "no"			# httpd supports sending tags to listening streams.
 }
 ```
+
+If experiencing packet loss on Songcast or Airplay receiver try the following mod:
+```
+nano /etc/sysctl.conf
+```
+
+Modify or Add the following lines:
+```
+net.core.rmem_max = 1310720
+net.core.rmem_default = 1310720
+net.core.wmem_default=1310720
+net.core.wmem_max=1310720
+```
+
