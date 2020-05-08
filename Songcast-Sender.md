@@ -30,3 +30,8 @@ net.core.wmem_default=1310720
 net.core.wmem_max=1310720
 ```
 
+To check on packet loss use the command:
+```
+netstat -suna
+```
+
