@@ -178,6 +178,30 @@ To reorder my cards, I first create a file named /etc/modprobe.d/alsa-base.conf.
 
 The comments should explain what each line does. Once you do that, it seems you have to reboot your machine for it to work.
 
+As of June 2020 the Alsa Device name seems to have changed from PCM to Headphone, so if not using a DAC with the Raspi to get the volume control to work edit the /etc/mpd.conf file to be like this:
+```
+# Audio Output ################################################################
+#
+# MPD supports various audio output types, as well as playing through multiple
+# audio outputs at the same time, through multiple audio_output settings
+# blocks. Setting this block is optional, though the server will only attempt
+# autodetection for one sound card.
+#
+# An example of an ALSA output:
+#
+audio_output {
+        type            "alsa"
+        name            "My ALSA Device"
+        device          "hw:0,0"        # optional
+        mixer_type      "hardware"      # optional
+#       mixer_device    "default"       # optional
+        mixer_control   "Headphone"     # optional
+        mixer_index     "0"             # optional
+}
+```
+
+
+
 
 If you are using an ArchLinux Raspi, please note, that you need to have the package binutils (we need the binary readelf) installed, to automatically detect the ABI (HardFloat or SoftFloat). Furthermore (on all platforms) you can link the corresponding lib directory to the default directory, e.g.
 
