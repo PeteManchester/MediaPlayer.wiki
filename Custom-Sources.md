@@ -1,4 +1,4 @@
-Custom sources can be added using the `InputSources.xml` file. Each source appears as a selectable input with the control point.
+Custom sources can be added using the `InputSources.xml` file: each source is selectable from the control point.
 
 Parameters
 
