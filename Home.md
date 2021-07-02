@@ -12,7 +12,9 @@ Welcome to the MediaPlayer wiki!
 
 [AirPlay](https://github.com/PeteManchester/MediaPlayer/wiki/AirPlay)  
 
-[Songcast](https://github.com/PeteManchester/MediaPlayer/wiki/Songcast-Receiver)  
+[Songcast](https://github.com/PeteManchester/MediaPlayer/wiki/Songcast-Receiver)
+
+[Custom Sources](https://github.com/PeteManchester/MediaPlayer/wiki/Custom-Sources)
 
 ## Plugins
 
