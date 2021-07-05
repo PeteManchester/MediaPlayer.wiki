@@ -11,7 +11,7 @@ The format of the xml is very easy:
 'name' is the name you want displayed in the Control Point.  
 'type' can be either PlayList, Radio, Receiver or Custom.  
 'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected.   
-'START_SCRIPT': Script to run to set up the source. This can be used to start internal sources, that is, sources located on the computer which MediaPlayer is running on.
+'START_SCRIPT': Script to run to set up the source. This can be used to start internal sources, that is, sources located on the computer which MediaPlayer is running on.   
 'STOP_SCRIPT': Script which is run when the source is deselected. Any internal source should be switched off or muted using this script.
 
 There is also configuration for a standby_pin that will be high when not in standby and low when in standby, this could be used to switch on an off external equipment such as an amplifier.
