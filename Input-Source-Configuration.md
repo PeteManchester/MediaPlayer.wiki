@@ -10,7 +10,7 @@ The InputSources.xml file which should be located in the mediaplayer directory.
 The format of the xml is very easy:   
 'name' is the name you want displayed in the Control Point.  
 'type' can be either PlayList, Radio, Receiver or Custom.  
-'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected.
+'GPIO_PIN' is the GPIO Pin which will be taken high when that input is selected.   
 'START_SCRIPT': Script to run to set up the source. This can be used to start internal sources, that is, sources located on the computer which MediaPlayer is running on.
 'STOP_SCRIPT': Script which is run when the source is deselected. Any internal source should be switched off or muted using this script.
 
