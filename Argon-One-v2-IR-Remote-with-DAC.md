@@ -1,6 +1,8 @@
 ## How to configure the Argon IR Remote to work with a DAC that has multiple amixer controls:
 
 
+Referenced from: https://forums.raspberrypi.com/viewtopic.php?t=286230
+
 Edit /usr/bin/argonirexec
 
 `#!/bin/bash
