@@ -13,8 +13,8 @@ fi
 # Handlers for different key codes
 # Key codes: UP DOWN LEFT RIGHT BACK PLAYPAUSE MENU HOME OK MUTE VOLUMEUP VOLUMEDOWN
 
-#amixerdevice=$(/usr/bin/amixer scontrols |sed -n '1p' | sed -n "s/^.*'\(.*\)'.*$/\1/p")
-amixerdevice="PCM"
+amixerdevice=$(/usr/bin/amixer scontrols |sed -n '1p' | sed -n "s/^.*'\(.*\)'.*$/\1/p")
+#amixerdevice="PCM"
 if [ $1 == "VOLUMEUP" ]
 then
         /usr/bin/amixer set $amixerdevice -- $[$(/usr/bin/amixer get $amixerdevice|grep -o [0-9]*%|sed -n '1p' | sed 's/%//')+5]%
