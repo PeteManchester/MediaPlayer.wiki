@@ -5,7 +5,7 @@ Referenced from: https://forums.raspberrypi.com/viewtopic.php?t=286230
 
 Edit /usr/bin/argonirexec
 
-`#!/bin/bash
+```#!/bin/bash
 
 if [ -z "$1" ]
 then
@@ -29,7 +29,7 @@ elif [ $1 == "MUTE" ]
 then
         /usr/bin/amixer set $amixerdevice toggle
 fi
-`
+```
 
 For AutoStart On Reboot, add this to the /etc/rc.local before exit 0
 
