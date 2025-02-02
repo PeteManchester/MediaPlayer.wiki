@@ -2,7 +2,7 @@ Welcome to the MediaPlayer wiki!
 
 
 # Index
-[Install on Raspberry Pi](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi)
+[Install on Raspberry Pi](https://github.com/PeteManchester/MediaPlayer/wiki/Install-on-Raspberry-Pi)
 
 [Build Instructions](https://github.com/PeteManchester/MediaPlayer/wiki/Build-Instructions)
 
