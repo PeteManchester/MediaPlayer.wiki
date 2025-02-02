@@ -1,4 +1,4 @@
-To install MediaPlayer.
+# Install MediaPlayer
 
 Download the latest MediaPlayer.zip from https://github.com/PeteManchester/MediaPlayer/releases
 
@@ -43,61 +43,31 @@ Or to clean a file of ^M characters use the following command:
 
 `sed -i 's/\r$//g' <filename>`
 
-Or you can create your own run.sh by using nano, enter the text:
+Scripts to configure mediaplayer as a service can be found in the mediaplayer/scripts directory.
 
-```
-#!/bin/sh
+## Automatic startup
 
-DIRNAME="$( dirname "" )"
-cd "${DIRNAME}"
-java -jar /home/pi/mediaplayer/mediaplayer.jar &
-_wlanexist=$(ifconfig | grep wlan) || true
-if [ "$_wlanexist" ]; then
-	iwconfig wlan0 power off
-fi
-exit 0
-```
+A startup script and unit file can be found in mediaplayer/scripts/systemd. To install MediaPlayer:
 
-Ian has supplied some scripts that configure mediaplayer as a service:
+1. Edit mediaplayer.service to specify the correct path to the MediaPlayer files on your system.
 
-Edit the scripts in the mediaplayer/scripts folder.
+2. `sudo systemctl enable --now <path to files>/mediaplayer/scripts/systemd/mediaplayer.service`
 
-In the mediaplayer.sh script put the correct path to your mediaplayer directory.
-
-In the mediaplayer.init script edit the USER and GROUP
-
-Some of the scripts now seem to have got ^M characters in them, to clean a file of ^M characters use the following commands:
-
-```
-sed -i 's/\r$//g' mediaplayer.init
-sed -i 's/\r$//g' mediaplayer.sh
-```
-
- and then run the following commands:
-
-```
-sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
-sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
-sudo insserv mediaplayer
-```
-
-
-
-Once the service is installed mediplayer will be started when the raspberry pi boots up.
-You can also run the following commands
+Once the service is installed, MediaPlayer will be started when the Raspberry Pi boots up.
+You can also run the following commands:
 
 `sudo service mediaplayer status/start/stop/restart`
 
-If for any reason you need to remove the mediaplayer service, use the following command
+If for any reason you need to remove the mediaplayer service, use the following command:
 
-`insserv -r mediaplayer`
+sudo systemctl disable --now mediaplayer
 
-For those who are using only a Wifi connection you might need to disable the Power Management of your Wifi Adapter.
+If you are using a wifi connection, you might need to disable the power management of your wifi adapter.
 If you run iwconfig
 
 `iwconfig'
 
-You can see if Power Management is enabled:
+You can see if power management is enabled:
 
 ```
 pi@rpistudy ~ $ iwconfig
@@ -209,4 +179,4 @@ If you are using an ArchLinux Raspi, please note, that you need to have the pack
 ln -s mediaplayer_lib/ohNet/linux/armv6hf/ mediaplayer_lib/ohNet/default
 ```
 
-Currently we do provide the ohNet Libs for Win x86, Win x64, Linux i386, Linux x64, Linux Arm v5sf, Linux Arm v6sf, Linux Arm v6hf and Linux Arm v7.
+Currently we provide the ohNet Libs for Win x86, Win x64, Linux i386, Linux x64, Linux Arm v5sf, Linux Arm v6sf, Linux Arm v6hf and Linux Arm v7.
