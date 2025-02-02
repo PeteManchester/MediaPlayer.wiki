@@ -71,7 +71,7 @@ If you run iwconfig
 
 `iwconfig'
 
-You can see if power management is enabled:
+you can see if power management is enabled:
 
 ```
 pi@rpistudy ~ $ iwconfig
