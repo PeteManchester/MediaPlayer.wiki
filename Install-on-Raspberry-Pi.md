@@ -1,4 +1,4 @@
-Download the latest MediaPlayer.zip from https://github.com/PeteManchester/MediaPlayer/releases
+Download the latest MediaPlayer.zip from https://github.com/PeteManchester/MediaPlayer/releases.
 
 
 
