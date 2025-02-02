@@ -49,7 +49,11 @@ A startup script and unit file can be found in mediaplayer/scripts/systemd. To i
 
 1. Edit mediaplayer.service to specify the correct path to the MediaPlayer files on your system.
 
-2. `sudo systemctl enable --now <path to files>/mediaplayer/scripts/systemd/mediaplayer.service`
+2. Copy run_systemd.sh to the root of the MediaPlayer installation, e.g. /home/pi/mediaplayer.
+
+3. Add execute permissions to run_systemd.sh. For example `chmod +x /home/pi/run_systemd/sh`.
+
+4. `sudo systemctl enable --now <path to files>/mediaplayer/scripts/systemd/mediaplayer.service`
 
 Once the service is installed, MediaPlayer will be started when the Raspberry Pi boots up.
 You can also run the following commands:
