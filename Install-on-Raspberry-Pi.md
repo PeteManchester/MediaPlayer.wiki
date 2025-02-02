@@ -2,7 +2,7 @@ Download the latest MediaPlayer.zip from https://github.com/PeteManchester/Media
 
 
 
-Check if you have Java installed enter
+Check if you have Java installed:
 
 `java -version`
 
@@ -10,7 +10,7 @@ If you don't already have Java installed you will need to [Install Java](https:/
 
 Once you have Java installed you can start the installation.
 
-Install either MPD or MPlayer, if you already know which player you are going to use you don't need to install both, just the one you want to use. 
+Install either MPD or MPlayer. If you already know which player you are going to use you don't need to install both, just the one you want to use. 
 
 Install MPD
 
@@ -21,7 +21,7 @@ Or install MPlayer
 `sudo apt-get install mplayer`
  
 
-Extract the MediaPlayer.zip to the /home/pi/ directory (this should include the mediaplayer_lib directory)
+Extract the MediaPlayer.zip to your home directory, e.g. /home/pi.
 
 Change directory to /home/pi/mediaplayer
 
