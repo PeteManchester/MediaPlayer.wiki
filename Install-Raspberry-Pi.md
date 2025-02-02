@@ -1,5 +1,3 @@
-# Install MediaPlayer
-
 Download the latest MediaPlayer.zip from https://github.com/PeteManchester/MediaPlayer/releases
 
 
@@ -62,6 +60,8 @@ If for any reason you need to remove the mediaplayer service, use the following 
 
 sudo systemctl disable --now mediaplayer
 
+### Wifi Power Management
+
 If you are using a wifi connection, you might need to disable the power management of your wifi adapter.
 If you run iwconfig
 
@@ -114,6 +114,8 @@ fi
 
 exit 0
 ```
+
+### Using DACs on old versions of Raspberry Pi OS
 
 If you are using a USB DAC on Wheezy or before you may need to edit the /etc/modprobe.d/alsa-base.conf to enable the USB DAC.
 
@@ -171,9 +173,13 @@ audio_output {
 ```
 
 
+### Arch Linux
 
+If you are using Arch Linux on your Raspberry Pi, please note that you need to have the package binutils installed (we need the binary readelf), to automatically detect the ABI (HardFloat or SoftFloat).
 
-If you are using an ArchLinux Raspi, please note, that you need to have the package binutils (we need the binary readelf) installed, to automatically detect the ABI (HardFloat or SoftFloat). Furthermore (on all platforms) you can link the corresponding lib directory to the default directory, e.g.
+### ohNet Library
+
+The startup script for MediaPlayer should detect the platform it is running on and automatically select the correct version of the ohNet libraries. If you find that this is not working, you can link the corresponding lib directory to the default directory. For example:
 
 ```
 ln -s mediaplayer_lib/ohNet/linux/armv6hf/ mediaplayer_lib/ohNet/default
